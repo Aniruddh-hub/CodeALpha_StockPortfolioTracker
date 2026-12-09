@@ -1,0 +1,4 @@
+Stock Portfolio Summary
+TSLA Quantity: 400 Value: 100000
+MSFT Quantity: 420 Value: 176400
+Total Investment: 276400
